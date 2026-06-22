@@ -1,0 +1,306 @@
+$date
+	Mon Jun 22 12:53:23 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module mmu_tb $end
+$var wire 1 ! protection_fault $end
+$var wire 32 " physical_addr [31:0] $end
+$var wire 1 # page_fault $end
+$var wire 1 $ execute_fault $end
+$var reg 1 % access_exec $end
+$var reg 1 & access_read $end
+$var reg 1 ' access_write $end
+$var reg 1 ( clk $end
+$var reg 1 ) privilege $end
+$var reg 1 * rst $end
+$var reg 32 + virtual_addr [31:0] $end
+$scope module DUT $end
+$var wire 1 % access_exec $end
+$var wire 1 & access_read $end
+$var wire 1 ' access_write $end
+$var wire 1 ( clk $end
+$var wire 1 # page_fault $end
+$var wire 1 ) privilege $end
+$var wire 1 * rst $end
+$var wire 32 , virtual_addr [31:0] $end
+$var wire 20 - vpn [19:0] $end
+$var wire 20 . tlb_ppn [19:0] $end
+$var wire 1 / tlb_hit $end
+$var wire 1 ! protection_fault $end
+$var wire 32 0 physical_addr [31:0] $end
+$var wire 1 1 pX $end
+$var wire 1 2 pW $end
+$var wire 1 3 pV $end
+$var wire 1 4 pU $end
+$var wire 1 5 pR $end
+$var wire 12 6 offset [11:0] $end
+$var wire 1 $ execute_fault $end
+$var wire 1 7 allow $end
+$scope module PERM $end
+$var wire 1 % acc_ifetch $end
+$var wire 1 & acc_load $end
+$var wire 1 ' acc_store $end
+$var wire 1 7 allow $end
+$var wire 1 ! pfault $end
+$var wire 1 ) priv $end
+$var wire 1 $ xfault $end
+$var wire 1 8 x_ok $end
+$var wire 1 9 w_ok $end
+$var wire 1 : user_ok $end
+$var wire 1 ; r_ok $end
+$var wire 1 1 pX $end
+$var wire 1 2 pW $end
+$var wire 1 3 pV $end
+$var wire 1 4 pU $end
+$var wire 1 5 pR $end
+$upscope $end
+$scope module TLB $end
+$var wire 1 ( clk $end
+$var wire 1 < refill $end
+$var wire 1 = refill_R $end
+$var wire 1 > refill_U $end
+$var wire 1 ? refill_V $end
+$var wire 1 @ refill_W $end
+$var wire 1 A refill_X $end
+$var wire 20 B refill_ppn [19:0] $end
+$var wire 20 C refill_vpn [19:0] $end
+$var wire 1 * rst $end
+$var wire 20 D vpn [19:0] $end
+$var parameter 32 E ENTRIES $end
+$var parameter 32 F PPN_WIDTH $end
+$var parameter 32 G VPN_WIDTH $end
+$var reg 1 / hit $end
+$var reg 1 5 pR $end
+$var reg 1 4 pU $end
+$var reg 1 3 pV $end
+$var reg 1 2 pW $end
+$var reg 1 1 pX $end
+$var reg 20 H ppn [19:0] $end
+$var integer 32 I i [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10100 G
+b10100 F
+b10000 E
+$end
+#0
+$dumpvars
+bx I
+bx H
+bx D
+bz C
+bz B
+zA
+z@
+z?
+z>
+z=
+0<
+x;
+x:
+x9
+x8
+x7
+bx 6
+x5
+x4
+x3
+x2
+x1
+bx 0
+x/
+bx .
+bx -
+bx ,
+bx +
+1*
+x)
+0(
+x'
+x&
+x%
+x$
+x#
+bx "
+x!
+$end
+#5000
+07
+0$
+0!
+1#
+04
+01
+02
+05
+03
+b0xxxxxxxxxxxx "
+b0xxxxxxxxxxxx 0
+b0 .
+b0 H
+0/
+b10000 I
+1(
+#10000
+0(
+#15000
+b10000 I
+1(
+#20000
+17
+0#
+14
+11
+12
+15
+13
+b10100010 .
+b10100010 H
+1/
+b10000 I
+1:
+b10010 -
+b10010 D
+b10100010000000000000 "
+b10100010000000000000 0
+b0 6
+18
+19
+1;
+0(
+b10010000000000000 +
+b10010000000000000 ,
+0%
+0'
+1&
+0)
+0*
+#25000
+1(
+#30000
+0(
+#35000
+1(
+#40000
+0(
+#45000
+1(
+#50000
+0(
+#55000
+1(
+#60000
+0(
+#65000
+1(
+#70000
+1$
+07
+08
+b10000 I
+14
+01
+12
+15
+13
+b1000100010000000000000 "
+b1000100010000000000000 0
+b1000100010 .
+b1000100010 H
+1/
+b110100 -
+b110100 D
+0(
+1%
+b110100000000000000 +
+b110100000000000000 ,
+#75000
+1(
+#80000
+0(
+#85000
+1(
+#90000
+0(
+#95000
+1(
+#100000
+0(
+#105000
+1(
+#110000
+0(
+#115000
+1(
+#120000
+0(
+#125000
+1(
+#130000
+0(
+#135000
+1(
+#140000
+0(
+#145000
+1(
+#150000
+0(
+#155000
+1(
+#160000
+0(
+#165000
+1(
+#170000
+0;
+0:
+1#
+0$
+07
+b10000 I
+04
+02
+05
+03
+b0 "
+b0 0
+b0 .
+b0 H
+0/
+18
+b1010101 -
+b1010101 D
+0(
+0%
+b1010101000000000000 +
+b1010101000000000000 ,
+#175000
+1(
+#180000
+0(
+#185000
+1(
+#190000
+0(
+#195000
+1(
+#200000
+0(
+#205000
+1(
+#210000
+0(
+#215000
+1(
+#220000
+0(

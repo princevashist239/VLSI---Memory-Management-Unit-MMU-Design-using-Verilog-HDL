@@ -1,0 +1,9 @@
+read_verilog rtl/*.v
+
+hierarchy -top mmu_top
+
+synth -top mmu_top
+
+stat
+
+write_json mmu.json
